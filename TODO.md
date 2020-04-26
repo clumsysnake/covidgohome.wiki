@@ -28,8 +28,9 @@ DATASET / DATA FEED FIXES
 
 IMPROVE DATA ANALYSIS
 - show doubling rate; not sure how best to calculate that.
-- add city locations on maps
 - add IFR estimate, if possible
+- add YPLL graph!
+- add city locations on maps
 - our cfr is not correct, its not based off recoveries. is there a better term for that?
 - add display of large MSAs, maybe top... 30?
 - in chart tooltips, show full date, and time of data collection for each day
